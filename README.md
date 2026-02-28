@@ -80,8 +80,11 @@ Delivers **clean, reliable, and business-ready datasets** for dashboards, report
 - `dw_supply_chain_clean.csv` – Clean warehouse output
 - `dw_access_logs_clean.csv` – Aggregated access logs
 - 
+# Excel 
+<img width="1058" height="634" alt="Excel_Dashboard" src="https://github.com/user-attachments/assets/8737ed7b-9ff5-4d11-8223-bd353cbbf468" />
 
-# 📊 Supply Chain & Digital Engagement Analytics Dashboard
+
+# 📊 Supply Chain & Digital Engagement Analytics Power BI Dashboard
 
 > **A dual-dashboard analytics solution providing a 360° view of customer behavior and logistics performance — from first click to final delivery.**
 
@@ -244,6 +247,7 @@ Operations teams must be notified when:
 # 🏗️ System Architecture
 
 ## 1️⃣ Daily AI Business Summary Workflow
+![WhatsApp Image 2026-02-28 at 21 10 03](https://github.com/user-attachments/assets/2594eee1-22bb-4529-bd5e-e20fb52ba694)
 
 **Workflow Name:** `Daily_AI_Business_Summary_Static`
 
@@ -256,9 +260,11 @@ Operations teams must be notified when:
 5. Code Node (Merge JSON)
 6. AI Agent (Generate Business Summary)
 7. Gmail Notification
+!
 
 
 ## 2️⃣ Supply Chain Risk Alert Workflow
+![WhatsApp Image 2026-02-28 at 21 10 29](https://github.com/user-attachments/assets/f4fe7670-e4d6-477d-bd6e-51a66300aaed)
 
 **Workflow Name:** `Supply_Chain_Risk_Alert_Static`
 
