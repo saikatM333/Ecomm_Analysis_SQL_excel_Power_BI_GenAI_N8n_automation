@@ -152,7 +152,7 @@ Understand how users interact with the digital storefront and identify high-conv
 
 ---
 
-## 🧠 The “Aha!” Insight (Interview Gold)
+## 🧠  Insight 
 
 ### ⚡ Performance Gap Identified
 - 🏆 **Highest Sales Category:** Fishing (Supply Chain)
